@@ -1,17 +1,56 @@
-function Sidebar() {
+import {
+  LayoutDashboard,
+  BarChart3,
+  FileText,
+  Users,
+  Settings,
+  LogOut,
+} from "lucide-react";
+
+function Sidebar({ activePage, setActivePage }) {
+  const menuItems = [
+    { name: "Dashboard", icon: LayoutDashboard },
+    { name: "Analytics", icon: BarChart3 },
+    { name: "Reports", icon: FileText },
+    { name: "Customers", icon: Users },
+    { name: "Settings", icon: Settings },
+  ];
+
   return (
     <aside className="sidebar">
-      <h2 className="logo">Nexus Analytics</h2>
+      <h2 className="logo">
+        Nexus<span>.</span>
+      </h2>
+
+      <p className="menu-title">MAIN MENU</p>
 
       <nav>
-        <a href="#" className="active">
-          Dashboard
-        </a>
-        <a href="#">Analytics</a>
-        <a href="#">Reports</a>
-        <a href="#">Customers</a>
-        <a href="#">Settings</a>
+        {menuItems.map((item) => {
+          const Icon = item.icon;
+
+          return (
+            <button
+              key={item.name}
+              className={activePage === item.name ? "active" : ""}
+              onClick={() => setActivePage(item.name)}
+            >
+              <Icon size={19} />
+              <span>{item.name}</span>
+            </button>
+          );
+        })}
       </nav>
+
+      <div className="sidebar-bottom">
+        <div className="avatar">A</div>
+
+        <div>
+          <strong>Admin User</strong>
+          <small>Administrator</small>
+        </div>
+
+        <LogOut size={18} />
+      </div>
     </aside>
   );
 }
