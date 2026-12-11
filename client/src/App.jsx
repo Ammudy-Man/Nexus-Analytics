@@ -5,6 +5,10 @@ import Sidebar from "./components/Sidebar";
 import StatCard from "./components/StatCard";
 import RevenueChart from "./components/RevenueChart";
 import RecentActivity from "./components/RecentActivity";
+import Analytics from "./components/Analytics";
+import Reports from "./components/Reports";
+import Customers from "./components/Customers";
+import Settings from "./components/Settings";
 
 function App() {
   // Store the currently selected page
@@ -49,12 +53,30 @@ function App() {
   );
 
   // Other page content
-  const OtherPageContent = () => (
-    <div className="analytics-card">
-      <h2>{activePage}</h2>
-      <p>Welcome to the {activePage} page. We're building this section next.</p>
-    </div>
-  );
+  const OtherPageContent = () => {
+    if (activePage === "Analytics") {
+      return <Analytics />;
+    }
+
+    if (activePage === "Reports") {
+      return <Reports />;
+    }
+    if (activePage === "Customers") {
+      return <Customers />;
+    }
+    if (activePage === "Settings") {
+      return <Settings />;
+    }
+
+    return (
+      <div className="analytics-card">
+        <h2>{activePage}</h2>
+        <p>
+          Welcome to the {activePage} page. We're building this section next.
+        </p>
+      </div>
+    );
+  };
 
   return (
     <div className="dashboard">
