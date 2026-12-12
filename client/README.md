@@ -1,5 +1,9 @@
 # Nexus Analytics
 
+🚀 **Live Demo:** https://nexus-analytics-six.vercel.app/
+
+💻 **GitHub Repository:** https://github.com/Ammudy-Man/Nexus-Analytics
+
 A modern, dark-themed business analytics dashboard built with **React**, **Vite**, and **Recharts**. The interface brings business metrics, performance charts, reports, customer records, and account preferences together in one place.
 
 > **Project status:** Frontend portfolio prototype. The current screens use demonstration data; a backend, database, authentication, and persistent settings are future improvements.
