@@ -1,21 +1,39 @@
 # Nexus Analytics
 
-A modern analytics dashboard built with React, Vite, and Recharts. Nexus Analytics provides a clean interface for monitoring business performance, tracking customer activity, and viewing reports.
+A modern, dark-themed business analytics dashboard built with **React**, **Vite**, and **Recharts**. The interface brings business metrics, performance charts, reports, customer records, and account preferences together in one place.
 
-## Preview
+> **Project status:** Frontend portfolio prototype. The current screens use demonstration data; a backend, database, authentication, and persistent settings are future improvements.
 
-<!-- Add your dashboard screenshot here -->
-<!-- ![Nexus Analytics Dashboard](screenshots/dashboard.png) -->
+## Screenshots
+
+### Dashboard
+
+![Nexus Analytics Dashboard](screenshots/dashboard.png)
+
+### Analytics
+
+![Nexus Analytics Analytics page](screenshots/analytics.png)
+
+### Reports
+
+![Nexus Analytics Reports page](screenshots/reports.png)
+
+### Customers
+
+![Nexus Analytics Customers page](screenshots/customers.png)
+
+### Settings
+
+![Nexus Analytics Settings page](screenshots/settings.png)
 
 ## Features
 
-- **Dashboard Overview** — Business metrics and recent activity.
-- **Performance Analytics** — Revenue and user growth charts.
-- **Reports Management** — Report table with interactive detail modals.
-- **Customer Management** — Customer records, order counts, and spending information.
-- **Settings Interface** — Editable profile fields and preference controls.
-- **Responsive Layout** — Designed for desktop and smaller screens.
-- **Dark UI** — Modern dashboard styling.
+- **Dashboard overview** with revenue, user, order, and conversion metrics.
+- **Analytics page** with revenue and user growth visualizations.
+- **Reports page** with report statuses and an interactive details modal.
+- **Customer management view** with customer, order, spending, and status information.
+- **Settings interface** with editable profile fields and preference controls.
+- **Dark dashboard design** with sidebar navigation and responsive table layouts.
 
 ## Tech Stack
 
@@ -26,6 +44,31 @@ A modern analytics dashboard built with React, Vite, and Recharts. Nexus Analyti
 - Recharts
 - Lucide React
 
+## Getting Started
+
+### Prerequisites
+
+- Node.js and npm installed.
+
+### Installation
+
+```bash
+git clone https://github.com/Ammudy-Man/Nexus-Analytics.git
+cd Nexus-Analytics/client
+npm install
+npm run dev
+```
+
+Open the local address printed by Vite in your terminal.
+
+### Production build
+
+```bash
+npm run build
+```
+
+The production output is generated in `client/dist/`.
+
 ## Project Structure
 
 ```text
@@ -33,68 +76,33 @@ Nexus-Analytics/
 ├── client/
 │   ├── src/
 │   │   ├── components/
-│   │   │   ├── Sidebar.jsx
-│   │   │   ├── StatCard.jsx
-│   │   │   ├── RevenueChart.jsx
-│   │   │   ├── RecentActivity.jsx
-│   │   │   ├── Analytics.jsx
-│   │   │   ├── Reports.jsx
-│   │   │   ├── Customers.jsx
-│   │   │   └── Settings.jsx
 │   │   ├── App.jsx
 │   │   ├── App.css
 │   │   └── index.css
 │   └── package.json
+├── screenshots/
+│   ├── dashboard.png
+│   ├── analytics.png
+│   ├── reports.png
+│   ├── customers.png
+│   └── settings.png
 └── README.md
 ```
 
-## Getting Started
+## Roadmap
 
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/Ammudy-Man/Nexus-Analytics.git
-```
-
-### 2. Open the project
-
-```bash
-cd Nexus-Analytics/client
-```
-
-### 3. Install dependencies
-
-```bash
-npm install
-```
-
-### 4. Start development server
-
-```bash
-npm run dev
-```
-
-Open the local URL displayed in your terminal.
-
-## Demo Data
-
-This project currently uses sample data for demonstration purposes. It is a frontend project and does not yet provide live database-backed analytics.
-
-## Future Improvements
-
-- Node.js and Express backend
-- MySQL database integration
-- User authentication and authorization
-- Real-time analytics
-- Exportable reports
-- Persistent user settings
+- Connect the interface to a Node.js and Express API.
+- Store users, customers, and reports in MySQL.
+- Add authentication and role-based access.
+- Persist profile and application preferences.
+- Add report export and live analytics.
 
 ## Author
 
 **Ammar Abdurahman**
 
 - GitHub: [Ammudy-Man](https://github.com/Ammudy-Man)
-- LinkedIn: [Connect with me](https://www.linkedin.com/in/ammar-abdurahman-933233454/)
+- LinkedIn: [Ammar Abdurahman](https://www.linkedin.com/in/ammar-abdurahman-933233454/)
 
 ---
 
