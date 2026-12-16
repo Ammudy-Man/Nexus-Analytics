@@ -5,6 +5,8 @@ import {
   Users,
   Settings,
   LogOut,
+  Package,
+  ShoppingCart,
 } from "lucide-react";
 
 function Sidebar({ activePage, setActivePage }) {
@@ -13,6 +15,8 @@ function Sidebar({ activePage, setActivePage }) {
     { name: "Analytics", icon: BarChart3 },
     { name: "Reports", icon: FileText },
     { name: "Customers", icon: Users },
+    { name: "Orders", icon: ShoppingCart },
+    { name: "Products", icon: Package },
     { name: "Settings", icon: Settings },
   ];
 
